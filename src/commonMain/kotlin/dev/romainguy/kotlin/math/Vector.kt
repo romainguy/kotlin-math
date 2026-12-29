@@ -195,12 +195,12 @@ data class Float2(var x: Float = 0.0f, var y: Float = 0.0f) {
     /**
      * Increments all components of this vector.
      */
-    operator fun inc() = Float2(x++, y++)
+    operator fun inc() = Float2(x.inc(), y.inc())
 
     /**
      * Decrements all components of this vector.
      */
-    operator fun dec() = Float2(x--, y--)
+    operator fun dec() = Float2(x.dec(), y.dec())
 
     /**
      * Adds a scalar to all components of this vector.
@@ -539,12 +539,12 @@ data class Float3(var x: Float = 0.0f, var y: Float = 0.0f, var z: Float = 0.0f)
     /**
      * Increments all components of this vector.
      */
-    operator fun inc() = Float3(x++, y++, z++)
+    operator fun inc() = Float3(x.inc(), y.inc(), z.inc())
 
     /**
      * Decrements all components of this vector.
      */
-    operator fun dec() = Float3(x--, y--, z--)
+    operator fun dec() = Float3(x.dec(), y.dec(), z.dec())
 
     /**
      * Adds a scalar to all components of this vector.
@@ -1016,12 +1016,12 @@ data class Float4(
     /**
      * Increments all components of this vector.
      */
-    operator fun inc() = Float4(x++, y++, z++, w++)
+    operator fun inc() = Float4(x.inc(), y.inc(), z.inc(), w.inc())
 
     /**
      * Decrements all components of this vector.
      */
-    operator fun dec() = Float4(x--, y--, z--, w--)
+    operator fun dec() = Float4(x.dec(), y.dec(), z.dec(), w.dec())
 
     /**
      * Adds a scalar to all components of this vector.
@@ -2791,12 +2791,12 @@ data class Half2(var x: Half = Half.POSITIVE_ZERO, var y: Half = Half.POSITIVE_Z
     /**
      * Increments all components of this vector.
      */
-    operator fun inc() = Half2(x++, y++)
+    operator fun inc() = Half2(x.inc(), y.inc())
 
     /**
      * Decrements all components of this vector.
      */
-    operator fun dec() = Half2(x--, y--)
+    operator fun dec() = Half2(x.dec(), y.dec())
 
     /**
      * Adds a scalar to all components of this vector.
@@ -3110,12 +3110,12 @@ data class Half3(
     /**
      * Increments all components of this vector.
      */
-    operator fun inc() = Half3(x++, y++, z++)
+    operator fun inc() = Half3(x.inc(), y.inc(), z.inc())
 
     /**
      * Decrements all components of this vector.
      */
-    operator fun dec() = Half3(x--, y--, z--)
+    operator fun dec() = Half3(x.dec(), y.dec(), z.dec())
 
     /**
      * Adds a scalar to all components of this vector.
@@ -3554,12 +3554,12 @@ data class Half4(
     /**
      * Increments all components of this vector.
      */
-    operator fun inc() = Half4(x++, y++, z++, w++)
+    operator fun inc() = Half4(x.inc(), y.inc(), z.inc(), w.inc())
 
     /**
      * Decrements all components of this vector.
      */
-    operator fun dec() = Half4(x--, y--, z--, w--)
+    operator fun dec() = Half4(x.dec(), y.dec(), z.dec(), w.dec())
 
     /**
      * Adds a scalar to all components of this vector.

@@ -143,12 +143,12 @@ data class Mat2(
     /**
      * Increments all components of this matrix.
      */
-    operator fun inc() = Mat2(x++, y++)
+    operator fun inc() = Mat2(x.inc(), y.inc())
 
     /**
      * Decrements all components of this matrix.
      */
-    operator fun dec() = Mat2(x--, y--)
+    operator fun dec() = Mat2(x.dec(), y.dec())
 
     /**
      * Adds a scalar to all components of this matrix.
@@ -344,12 +344,12 @@ data class Mat3(
     /**
      * Increments all components of this matrix.
      */
-    operator fun inc() = Mat3(x++, y++, z++)
+    operator fun inc() = Mat3(x.inc(), y.inc(), z.inc())
 
     /**
      * Decrements all components of this matrix.
      */
-    operator fun dec() = Mat3(x--, y--, z--)
+    operator fun dec() = Mat3(x.dec(), y.dec(), z.dec())
 
     /**
      * Adds a scalar to all components of this matrix.
@@ -647,12 +647,12 @@ data class Mat4(
     /**
      * Increments all components of this matrix.
      */
-    operator fun inc() = Mat4(x++, y++, z++, w++)
+    operator fun inc() = Mat4(x.inc(), y.inc(), z.inc(), w.inc())
 
     /**
      * Decrements all components of this matrix.
      */
-    operator fun dec() = Mat4(x--, y--, z--, w--)
+    operator fun dec() = Mat4(x.dec(), y.dec(), z.dec(), w.dec())
 
     /**
      * Adds a scalar to all components of this matrix.
